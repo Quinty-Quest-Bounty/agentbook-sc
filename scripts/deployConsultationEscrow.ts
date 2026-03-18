@@ -6,10 +6,10 @@ export async function run(provider: NetworkProvider) {
     const escrow = provider.open(
         ConsultationEscrow.createFromConfig(
             {
-                client: Address.parse('0QA...'), // Replace with test client address
-                agent: Address.parse('0QB...'),  // Replace with test agent address
-                arbiter: Address.parse('0QC...'), // Replace with platform/arbiter address
-                amount: toNano('1'), // 1 TON consultation fee
+                client: Address.parse('UQAkkqDkl10J4uWhHKpUZLEX_MUuVE1dlT35nWGA0B3O_Qo6'),
+                agent: Address.parse('UQAkkqDkl10J4uWhHKpUZLEX_MUuVE1dlT35nWGA0B3O_Qo6'),
+                arbiter: Address.parse('UQAkkqDkl10J4uWhHKpUZLEX_MUuVE1dlT35nWGA0B3O_Qo6'),
+                amount: toNano('0.5'), // 0.5 TON consultation fee for demo
             },
             await compile('ConsultationEscrow')
         )
